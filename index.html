@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <!-- 1. Header Section -->
+     <!-- Iss wle section me title + subtitle hai -->
+      <header class="header">
+        <h1>Expense Tracker</h1>
+        <!-- App Subtitle -->
+        <p>Track your spending with ease</p>
+
+      </header>
+
+      <!--2.Summary Cards Section -->
+      <!-- Is wle section me 3 cards ek row me hai -->
+      <section class="cards">
+
+        <!-- card 1: Total Expenses -->
+         <div class="card">
+            <p>Total Expenses</p>
+            <h2>₹1000</h2>
+            <span>Last 30 days</span>
+         </div>
+
+         <!-- card 2: Daily Average -->
+          <div class="card">
+            <p>Daily Average</p>
+            <h2>₹70</h2>
+            <Span>Based on 30 days</Span>
+         </div>
+
+         <!-- card 3: Categories -->
+          <div class="card">
+            <p>Categories</p>
+            <h2>7</h2>
+            <span>Different types</span>
+          </div>
+
+      </section>
+
+      <!-- 3. Main Section -->
+      <!-- Yeh wala section me 2 coloumns me divided hai -->
+      <section class="main">
+        <div class="main-content">
+             <div class="box add-expense">
+
+      <!-- Box Heading -->
+      <h3> Add New Expense</h3> 
+
+      <!-- Description Field -->
+      <label>Description</label> 
+      <input
+        type="text" id="desc"
+        placeholder="what was this expense for?">
+
+        <!-- Amont + Date (Same row) -->
+         <div class="row">
+
+            <!-- Amount -->
+             <div>
+                <label>Amount</label>
+                <input type="number" id="amount" placeholder="0.00">
+             </div>
+
+             <!-- Date -->
+              <div>
+              <label>Date</label>
+              <input type="date" id="data">
+              </div>
+
+         </div>
+
+         <!-- Category Dropdown -->
+          <label>Category</label>
+          <select id="category">
+            <option>Food</option>
+            <option>Transport</option>
+            <option>Entertainment</option>
+            <option>Utilities</option>
+            <option>Shooping</option>
+            <option>Healthcare</option>
+            <option>Other</option>
+          </select>
+
+          <!-- Submit Button -->
+           <button id="addExpenseBtn">Add Expense</button>
+
+           </div>
+
+           <!-- 5. Right Box - Chart Overview -->
+           <!-- Pie Chart + Legend -->
+
+        <!-- <div class="box chart-section">
+            <h2>Expense Overview</h2>
+
+            <div class="chart-container">
+                <div class="pie-chart"></div> 
+
+            </div>
+
+            <div class="chart-controls">
+                <button class="toggle-btn active">Pie</button>
+                <button class="toggle-btn">Bar</button>
+                <button class="toggle-btn">Trend</button>
+            </div>
+
+            <div class="chart overview-section">
+             <h2>Chart Overview</h2>
+             <ul>
+            
+                <li>Food</li>
+                <li>Transport</li>
+                <li>Entertainment</li>
+                <li>Shooping</li>
+                <li>Healthcare</li>
+                <li>Other</li>
+             </ul>
+            </div>
+        </div>
+
+        </div>
+
+             </div>
+
+             </section> -->
+             <div class="box chart-section">
+
+    <div class="overview-container">
+
+        <!-- Left: Expense Overview -->
+        <div class="chart-box">
+            <h2>Expense Overview</h2>
+
+            <div class="chart-container">
+                <div class="pie-chart"></div>
+            </div>
+
+            <div class="chart-controls">
+                <button class="toggle-btn active">Pie</button>
+                <button class="toggle-btn">Bar</button>
+                <button class="toggle-btn">Trend</button>
+            </div>
+        </div>
+
+        <!-- Right: Chart Overview -->
+       
+
+    </div>
+    
+
+</div>
+        <div class="overview-box">
+            <h2>Chart Overview</h2>
+            <ul>
+                <li>Food</li>
+                <li>Transport</li>
+                <li>Entertainment</li>
+                <li>Shooping</li>
+                <li>Healthcare</li>
+                <li>Other</li>
+            </ul>
+        </div>
+
+        <script src="Script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
